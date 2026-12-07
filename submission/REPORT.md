@@ -4,7 +4,7 @@
 
 **Repo** `K5-L3A-Track3-Day21-PhanNhatTruong-2A202603459-LoRASFT` · **Công cụ AI đã dùng** OpenAI Codex
 
-**Tệp cục bộ** [Adapter ZIP](../out/day21-adapter.zip) · [GGUF Q4_K_M](../out/n21-Q4_K_M.gguf) · [Mã SHA-256](../results/artifact_manifest.json)
+**Tệp nộp trên Google Drive** [Adapter ZIP](https://drive.google.com/file/d/1rWKQWAU5D3XheoOFRIl6cmGcnmYDcBzB/view?usp=drive_link) · [GGUF Q4_K_M](https://drive.google.com/file/d/1jjuCqO8escF05Oo21UZKOQAtiLy_-2ug/view?usp=drive_link) · [Mã SHA-256](../results/artifact_manifest.json)
 
 **Phiên chạy** [Colab](https://colab.research.google.com/drive/1j_7LbMv3LogtAKOLl9JL_zlRiRqXO26o)
 
