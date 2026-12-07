@@ -1,0 +1,18 @@
+{
+  "day21-adapter.zip": {
+    "bytes": 39514934,
+    "sha256": "696a58f74bffae73bb06d138171e845429c634961aae5a81b5d17106568d7e89"
+  },
+  "n21-Q4_K_M.gguf": {
+    "bytes": 396704608,
+    "sha256": "31679c1b1a9b97bafaace94b21dfabfb649e7024edc7e2c476ab6cd2e5af0045"
+  },
+  "n21-Q8_0.gguf": {
+    "bytes": 639446880,
+    "sha256": "a1143c5c947c0f54377587ac2939ac87523b96b271d47f17c61b4f0223e399d6"
+  },
+  "n21-f16.gguf": {
+    "bytes": 1198182240,
+    "sha256": "22b1c6c7d0cd1791dbf9e95292104c5732838f6261eded7ef7c564e6c434e104"
+  }
+}
